@@ -10,7 +10,7 @@
 - 👯 I’m looking to collaborate on ai(computer vision/nlp)
 - 💬 Ask me about maching lerning or front-end dev
 - 📫 How to reach me: contact me on social media links 
-- ⚡ Fun fact: deep thinker wiser solution (⚡)
+- ⚡ fact: deep thinker wiser solution (⚡)
 -->
 
 ## 🌐 Socials:
