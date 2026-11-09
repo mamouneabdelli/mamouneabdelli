@@ -5,10 +5,9 @@
 
 
 
-- 🔭 I’m currently working on AI/ML/DL/FRONT-END/UI,UX
-- 🌱 I’m currently learning on ai/front-dev
-- 👯 I’m looking to collaborate on ai(computer vision/nlp)
-- 💬 Ask me about maching lerning or front-end dev
+- 🔭 I’m currently working on AI/ML
+- 🌱 I’m currently learning computer vision and cnn then integrate technologies with fpv drones 
+- 👯 I’m looking to collaborate on ML/DL
 - 📫 How to reach me: contact me on social media links 
 - ⚡ fact: deep thinker wiser solution (⚡)
 -->
