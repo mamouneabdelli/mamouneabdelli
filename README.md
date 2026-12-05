@@ -65,12 +65,16 @@ I'm a third-year Computer Science Engineering student specializing in **Artifici
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mamouneabdelli&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mamouneabdelli&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img src="https://img.shields.io/github/followers/mamouneabdelli?style=for-the-badge&logo=github&label=Followers&color=181717" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/mamouneabdelli?style=for-the-badge&logo=github&label=Stars&color=181717" alt="Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=mamouneabdelli&label=Profile%20views&style=for-the-badge&color=0e75b6" alt="Profile views"/>
 </p>
 
----
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mamouneabdelli&theme=tokyonight" alt="GitHub stats"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mamouneabdelli&theme=tokyonight" alt="Top languages"/>
+</p>
 
 <p align="center">
-  <i>Open to collaboration on ML/DL projects. Let's build something intelligent. 🚀</i>
+  <img src="https://streak-stats.demolab.com?user=mamouneabdelli&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
