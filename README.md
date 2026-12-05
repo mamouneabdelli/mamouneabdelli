@@ -17,7 +17,7 @@
 
 ## 🧠 About Me
 
-I'm a third-year Computer Science Engineering student specializing in **Artificial Intelligence**, passionate about designing, training, and deploying **machine learning and deep learning models**. I like to approach problems with careful thinking and look for solutions that are simple, robust, and well reasoned.
+I'm a fourth-year Computer Science Engineering student specializing in **Artificial Intelligence**, passionate about designing, training, and deploying **machine learning and deep learning models**. I like to approach problems with careful thinking and look for solutions that are simple, robust, and well reasoned.
 
 - 🔭 **Currently working on:** AI/ML projects and model development
 - 🌱 **Currently learning:** Computer Vision and Convolutional Neural Networks (CNNs)
